@@ -1,5 +1,6 @@
 # House-Prediction-Prices
 A beginner-friendly Machine Learning project that predicts residential house prices based on various property features using Linear Regression. The project involves data preprocessing, exploratory data analysis, feature encoding, model training, and performance evaluation using Python and Scikit-learn.
+
 📌 Overview
 
 This project focuses on predicting house prices based on various property features. It demonstrates the fundamental Machine Learning workflow, from data exploration and preprocessing to model training and evaluation.
